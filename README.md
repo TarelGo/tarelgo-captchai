@@ -26,6 +26,7 @@ and even the headers still gets a byte-identical `404` on the AI branch.
 </div>
 
 ---
+Developer playground. NOT for production.
 
 ## ✨ Why CaptchAI?
 
