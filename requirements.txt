@@ -2,10 +2,10 @@
 # Versions match the verified test run by TarelGo Development (https://tarelgo.com).
 # Update ONLY after pip-audit and a full pytest run.
 
-fastapi==0.165.0
-uvicorn==0.54.0
+fastapi==0.165.1
+uvicorn==0.55.0
 pydantic==2.14.4
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 cryptography==50.0.2
 httpx==0.29.0
 
